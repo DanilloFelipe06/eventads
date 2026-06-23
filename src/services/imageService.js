@@ -1,8 +1,8 @@
 // src/services/imageService.js
 import * as ImagePicker from 'expo-image-picker';
 
-const CLOUD_NAME = 'dcpuc3vzt';
-const UPLOAD_PRESET = 'eventads_preset';
+const CLOUD_NAME = process.env.EXPO_PUBLIC_CLOUDINARY_CLOUD_NAME;
+const UPLOAD_PRESET = process.env.EXPO_PUBLIC_CLOUDINARY_PRESET;
 
 // Abre a galeria e retorna o asset selecionado (ou null se cancelar)
 export async function escolherImagem() {

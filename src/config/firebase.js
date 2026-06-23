@@ -5,12 +5,12 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
- apiKey: "AIzaSyBef_E8wOEc_h9guDn5WX5Ff7-BLT4BWCA",
-  authDomain: "eventads-333eb.firebaseapp.com",
-  projectId: "eventads-333eb",
-  storageBucket: "eventads-333eb.firebasestorage.app",
-  messagingSenderId: "161586090040",
-  appId: "1:161586090040:web:0d381fb21f7678c0f196cd"};
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,};
 
 let auth = null;
 let db = null;
