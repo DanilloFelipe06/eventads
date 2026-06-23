@@ -4,6 +4,7 @@
 node_modules/
 
 # Expo
+.claude/
 .expo/
 dist/
 web-build/
@@ -12,7 +13,6 @@ expo-env.d.ts
 # Native
 .kotlin/
 .env
-
 *.orig.*
 *.jks
 *.p8
